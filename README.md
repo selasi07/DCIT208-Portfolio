@@ -5,8 +5,8 @@ DZUDZOR SELASI ANNETTE ESI
 This repository contains my work, reflections, and project contributions for DCIT 208 Software Engineering
 
 ## Team Project 
-Project: ScentHub 
-Team: InnovateX 
+Project: Never Before Cosmetics 
+Team: TEAM-ALPHA 
 
 ## Skills
 -Phython
